@@ -54,5 +54,3 @@ Full-Stack Web Developer | Industrial Engineer
 ⭐ If you find this project useful, consider giving the repository a star!
 
 Learn. Build. Innovate. Share.
-
-<img width="1254" height="1000" alt="1000066355" src="https://github.com/user-attachments/assets/06c1c558-92bb-4ea7-8821-71730332a96d" />
