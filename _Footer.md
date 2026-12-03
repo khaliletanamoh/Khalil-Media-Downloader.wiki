@@ -2,7 +2,7 @@
 
 <div align="center">🎬 Khalil Media Downloader
 
-Developed with ❤️ by Khalil Etana
+Developed by Khalil Etana
 
 "GitHub Repository" (https://github.com/khaliletanamoh/Khalil-Media-Downloader) · "Developer Website" (https://khaliletanamoh.com)
 
